@@ -11834,5 +11834,237 @@
       "roa": null,
       "roe": null
     }
+  },
+  {
+    "year": 2026,
+    "reprt_code": "11014",
+    "fs_div": "CFS",
+    "category": "quarterly",
+    "period": "2026 Q3",
+    "rcept_no": "20261113001344",
+    "report_name": "분기보고서 (2026.09)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001344",
+    "values": {
+      "revenue": 6127296077246,
+      "operating_profit": 728695868085,
+      "net_income": 422495683072,
+      "assets": 26591571556326,
+      "liabilities": 11594069700917,
+      "equity": 14997501855409,
+      "current_assets": 14455518809496,
+      "current_liabilities": 9173054619669,
+      "cash": 7746307671499,
+      "ocf": 540939828803,
+      "icf": 1257684029315,
+      "fcf_financing": -375319726228
+    },
+    "quarter_values": {
+      "revenue": 2086762829770,
+      "operating_profit": 240281867628,
+      "net_income": 177679172533
+    },
+    "trace": {
+      "revenue": {
+        "account_id": "ifrs-full_Revenue",
+        "account_nm": "영업수익",
+        "field": "thstrm_add_amount",
+        "rcept_no": "20261113001344"
+      },
+      "operating_profit": {
+        "account_id": "dart_OperatingIncomeLoss",
+        "account_nm": "영업이익",
+        "field": "thstrm_add_amount",
+        "rcept_no": "20261113001344"
+      },
+      "net_income": {
+        "account_id": "ifrs-full_ProfitLoss",
+        "account_nm": "당기순이익(손실)",
+        "field": "thstrm_add_amount",
+        "rcept_no": "20261113001344"
+      },
+      "assets": {
+        "account_id": "ifrs-full_Assets",
+        "account_nm": "자산총계",
+        "field": "thstrm_amount",
+        "rcept_no": "20261113001344"
+      },
+      "liabilities": {
+        "account_id": "ifrs-full_Liabilities",
+        "account_nm": "부채총계",
+        "field": "thstrm_amount",
+        "rcept_no": "20261113001344"
+      },
+      "equity": {
+        "account_id": "ifrs-full_Equity",
+        "account_nm": "자본총계",
+        "field": "thstrm_amount",
+        "rcept_no": "20261113001344"
+      },
+      "current_assets": {
+        "account_id": "ifrs-full_CurrentAssets",
+        "account_nm": "유동 자산",
+        "field": "thstrm_amount",
+        "rcept_no": "20261113001344"
+      },
+      "current_liabilities": {
+        "account_id": "ifrs-full_CurrentLiabilities",
+        "account_nm": "유동 부채",
+        "field": "thstrm_amount",
+        "rcept_no": "20261113001344"
+      },
+      "cash": {
+        "account_id": "ifrs-full_CashAndCashEquivalents",
+        "account_nm": "현금및현금성자산",
+        "field": "thstrm_amount",
+        "rcept_no": "20261113001344"
+      },
+      "ocf": {
+        "account_id": "ifrs-full_CashFlowsFromUsedInOperatingActivities",
+        "account_nm": "영업활동현금흐름",
+        "field": "thstrm_amount",
+        "rcept_no": "20261113001344"
+      },
+      "icf": {
+        "account_id": "ifrs-full_CashFlowsFromUsedInInvestingActivities",
+        "account_nm": "투자활동현금흐름",
+        "field": "thstrm_amount",
+        "rcept_no": "20261113001344"
+      },
+      "fcf_financing": {
+        "account_id": "ifrs-full_CashFlowsFromUsedInFinancingActivities",
+        "account_nm": "재무활동현금흐름",
+        "field": "thstrm_amount",
+        "rcept_no": "20261113001344"
+      }
+    },
+    "warnings": [],
+    "status": "api",
+    "ratios": {
+      "operating_margin": 11.89261721481105,
+      "net_margin": 6.8953038623505964,
+      "debt_ratio": 77.30667288922844,
+      "current_ratio": 157.5867517293559,
+      "equity_ratio": 56.39945658586384,
+      "revenue_yoy": 2.4867308194180815,
+      "operating_profit_yoy": 45.921704764338855,
+      "roa": null,
+      "roe": null
+    }
+  },
+  {
+    "year": 2026,
+    "reprt_code": "11014",
+    "fs_div": "OFS",
+    "category": "quarterly",
+    "period": "2026 Q3",
+    "rcept_no": "20261113001344",
+    "report_name": "분기보고서 (2026.09)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001344",
+    "values": {
+      "revenue": 2117791447998,
+      "operating_profit": 363314164925,
+      "net_income": 583212891386,
+      "assets": 12027526804398,
+      "liabilities": 3933378003740,
+      "equity": 8094148800658,
+      "current_assets": 2896397258011,
+      "current_liabilities": 2604555201847,
+      "cash": 2379283086431,
+      "ocf": 385591882302,
+      "icf": -1437531346,
+      "fcf_financing": -110131497025
+    },
+    "quarter_values": {
+      "revenue": 702911767070,
+      "operating_profit": 117805867323,
+      "net_income": 100359070202
+    },
+    "trace": {
+      "revenue": {
+        "account_id": "ifrs-full_Revenue",
+        "account_nm": "영업수익",
+        "field": "thstrm_add_amount",
+        "rcept_no": "20261113001344"
+      },
+      "operating_profit": {
+        "account_id": "dart_OperatingIncomeLoss",
+        "account_nm": "영업이익",
+        "field": "thstrm_add_amount",
+        "rcept_no": "20261113001344"
+      },
+      "net_income": {
+        "account_id": "ifrs-full_ProfitLoss",
+        "account_nm": "당기순이익(손실)",
+        "field": "thstrm_add_amount",
+        "rcept_no": "20261113001344"
+      },
+      "assets": {
+        "account_id": "ifrs-full_Assets",
+        "account_nm": "자산총계",
+        "field": "thstrm_amount",
+        "rcept_no": "20261113001344"
+      },
+      "liabilities": {
+        "account_id": "ifrs-full_Liabilities",
+        "account_nm": "부채총계",
+        "field": "thstrm_amount",
+        "rcept_no": "20261113001344"
+      },
+      "equity": {
+        "account_id": "ifrs-full_Equity",
+        "account_nm": "자본총계",
+        "field": "thstrm_amount",
+        "rcept_no": "20261113001344"
+      },
+      "current_assets": {
+        "account_id": "ifrs-full_CurrentAssets",
+        "account_nm": "유동 자산",
+        "field": "thstrm_amount",
+        "rcept_no": "20261113001344"
+      },
+      "current_liabilities": {
+        "account_id": "ifrs-full_CurrentLiabilities",
+        "account_nm": "유동 부채",
+        "field": "thstrm_amount",
+        "rcept_no": "20261113001344"
+      },
+      "cash": {
+        "account_id": "ifrs-full_CashAndCashEquivalents",
+        "account_nm": "현금및현금성자산",
+        "field": "thstrm_amount",
+        "rcept_no": "20261113001344"
+      },
+      "ocf": {
+        "account_id": "ifrs-full_CashFlowsFromUsedInOperatingActivities",
+        "account_nm": "영업활동현금흐름",
+        "field": "thstrm_amount",
+        "rcept_no": "20261113001344"
+      },
+      "icf": {
+        "account_id": "ifrs-full_CashFlowsFromUsedInInvestingActivities",
+        "account_nm": "투자활동현금흐름",
+        "field": "thstrm_amount",
+        "rcept_no": "20261113001344"
+      },
+      "fcf_financing": {
+        "account_id": "ifrs-full_CashFlowsFromUsedInFinancingActivities",
+        "account_nm": "재무활동현금흐름",
+        "field": "thstrm_amount",
+        "rcept_no": "20261113001344"
+      }
+    },
+    "warnings": [],
+    "status": "api",
+    "ratios": {
+      "operating_margin": 17.15533251720559,
+      "net_margin": 27.538731065201222,
+      "debt_ratio": 48.59532608815201,
+      "current_ratio": 111.2050631891788,
+      "equity_ratio": 67.29686769601115,
+      "revenue_yoy": 8.338402104769171,
+      "operating_profit_yoy": 16.334683087253254,
+      "roa": null,
+      "roe": null
+    }
   }
 ]
